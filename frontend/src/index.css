@@ -1,0 +1,38 @@
+ body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+    padding-top: 70px; 
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 220px 1fr 320px;
+  height: 100vh;
+}
+
+.product-list {
+  overflow-y: auto;
+  padding: 20px;
+}
+
+.cart {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  border-left: 1px solid #ddd;
+  padding: 20px;
+  background: #fff;
+}
+.custom-container {
+  max-width: 1100px;   /* try 1000 / 1100 / 1200 */
+  margin: 0 auto;
+}
+/* Global container spacing */
+.container-fluid, .container {
+  padding-left: 5rem;  /* adjust as you want */
+  padding-right: 5rem; /* adjust as you want */
+  gap: 7rem;            /* items spacing if flex */
+}
+
+ 

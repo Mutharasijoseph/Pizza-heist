@@ -1,0 +1,12 @@
+ .footer-text {
+  color: #ccc; /* readable on dark background */
+  margin-bottom: 0;
+}
+
+/* Optional: make footer responsive padding */
+@media (max-width: 768px) {
+  footer .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+}

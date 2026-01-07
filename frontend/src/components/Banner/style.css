@@ -1,0 +1,32 @@
+/* Push banner below fixed navbar */
+.banner-wrapper {
+  margin-top: 20px; /* SAME as navbar height */
+}
+
+/* Banner images */
+.banner-img {
+  width: 350px;
+  height: 200px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.banner-img:hover {
+  transform: scale(1.05);
+}
+
+/* Row spacing */
+.banner-row {
+  gap: 3rem;
+  padding: 2rem 0;
+}
+
+/* Horizontal line */
+.my-hr {
+  border: 0;
+  height: 2px;
+  background-color: #eee;
+  width: 100%;
+  margin: 0;
+}
